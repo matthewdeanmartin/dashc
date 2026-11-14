@@ -1,0 +1,15 @@
+site_name: dashc
+site_url: https://dashc.readthedocs.io/
+site_description: Package Python source as a shell script that runs python -c.
+repo_url: https://github.com/matthewdeanmartin/dashc
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+
+nav:
+  - Overview: index.md
+  - User guide: guide.md
+
+plugins:
+  - search

@@ -98,7 +98,7 @@ make_docs:
 	pdoc dashc --html -o docs --force
 
 check_md:
-	$(VENV) linkcheckMarkdown README.md
+	$(VENV) python -X utf8 scripts/check_local_links.py README.md docs
 	$(VENV) markdownlint README.md --config .markdownlintrc
 	$(VENV) mdformat README.md docs/*.md
 

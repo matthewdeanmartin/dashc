@@ -45,15 +45,14 @@ This keeps `dashc` isolated in its own environment while making the CLI availabl
 Run with:
 
 ```bash
-dashc [--version] [--verbose|--quiet|--dry-run] <command> [options]
+dashc [--version] {file,module} [options]
 ```
 
 Global options:
 
 * `--version` – show version
-* `--verbose` – debug logging
-* `--quiet` – suppress logs except errors
-* `--dry-run` – simulate actions without writing files
+The `file` and `module` subcommands each accept `--verbose`, `--quiet`, and
+`--dry-run`. Use `dashc file --help` or `dashc module --help` for their options.
 
 ### Commands
 
@@ -104,6 +103,8 @@ dashc module ./send_email --entrypoint send_email.cli:main --out run_cli.sh
 ## Project Links
 
 - [GitHub](https://github.com/matthewdeanmartin/dashc)
+- [Homepage](https://matthewdeanmartin.github.io/dashc/)
+- [User guide source](https://github.com/matthewdeanmartin/dashc/blob/main/docs/guide.md)
 - [PyPI](https://pypi.org/project/dashc/)
 - [Bug Tracker](https://github.com/matthewdeanmartin/dashc/issues)
 - [Change Log](https://github.com/matthewdeanmartin/dashc/blob/main/CHANGELOG.md)

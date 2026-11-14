@@ -29,7 +29,8 @@ classifiers = [
 Repository = "https://github.com/matthewdeanmartin/dashc"
 Changelog = "https://github.com/matthewdeanmartin/dashc/blob/main/CHANGELOG.md"
 
-homepage = "https://github.com/matthewdeanmartin/dashc"
+Homepage = "https://matthewdeanmartin.github.io/dashc/"
+Documentation = "https://dashc.readthedocs.io/"
 issues = "https://github.com/matthewdeanmartin/dashc/issues/"
 
 
@@ -85,7 +86,7 @@ dev = [
     "pydoctest==0.2.1",
     "pdoc3>=0.5.0",
     "mdformat>=0.5.0",
-    "linkcheckmd>=1.4.0",
+    "markdown-it-py>=3.0.0",  # local Markdown link check
     "codespell>=2.2.6",
     "pyenchant>=3.2.2",
 ]

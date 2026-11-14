@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17182d"><title>dashc — Python source, one shell script</title>
+<meta name="description" content="{{ .Site.Params.description }}"><meta property="og:type" content="website">
+<meta property="og:title" content="dashc — Python source, one shell script"><meta property="og:description" content="{{ .Site.Params.description }}"><meta property="og:url" content="{{ .Site.BaseURL }}">
+{{ $css := resources.Get "css/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head><body>{{ block "main" . }}{{ end }}</body></html>

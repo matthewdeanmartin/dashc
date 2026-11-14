@@ -1,0 +1,10 @@
+baseURL = "https://matthewdeanmartin.github.io/dashc/"
+locale = "en-us"
+title = "dashc"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Turn a Python file or package into a Bash script that runs through python -c."
+  guide = "https://github.com/matthewdeanmartin/dashc/blob/main/docs/guide.md"
+  github = "https://github.com/matthewdeanmartin/dashc"
+  pypi = "https://pypi.org/project/dashc/"
