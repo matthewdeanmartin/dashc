@@ -19,5 +19,5 @@ __requires_python__ = ">=3.11"
 __readme__ = "README.md"
 __credits__ = [{"name": "Matthew Martin", "email": "matthewdeanmartin@gmail.com"}]
 __keywords__ = ["bash", "packaging"]
-__dependencies__ = ["jinja2", "orjson", "argcomplete"]
+__dependencies__ = ["jinja2", "argcomplete"]
 __status__ = "4 - Beta"
