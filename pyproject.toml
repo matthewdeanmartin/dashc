@@ -5,7 +5,7 @@ description = "Tool to generate python -c bash as if it were a package format."
 requires-python = ">=3.11"
 readme = "README.md"
 authors = [{ name = "Matthew Martin", email = "matthewdeanmartin@gmail.com" }]
-keywords = ["bash", "packaging"]
+keywords = ["python-tooling", "shell-scripting", "code-generation", "one-liner"]
 dependencies = [
     "jinja2",
     # CLI
@@ -22,6 +22,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development :: Code Generators",
 ]
 
 [project.urls]
